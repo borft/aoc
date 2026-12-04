@@ -11,9 +11,20 @@ for line in input(1):
 for c in cables:
   print(f'{c} => {cables[c]}')
 
+
+
+
 devices: list = []
 nodes = None
 outs = 0
+
+def update_route(node, next_nodes, routes):
+  for r in routes:
+    if r[:-1] == node:
+      r.append(next_)
+
+
+routes: dict = [['you']]
 while True:  
   if not nodes:
     # start
@@ -21,6 +32,9 @@ while True:
   
   _nodes = []
   for node in nodes:
+
+    add_node(node)
+
     print(f'checking: {node}')
     if node not in devices or 1:
       if node == 'out':
@@ -31,6 +45,7 @@ while True:
         for n in cables[node]:
           _nodes.append(n)
   nodes = _nodes.copy()
+
   if len(nodes) == 0:
     break
   
