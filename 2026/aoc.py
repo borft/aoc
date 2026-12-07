@@ -1,5 +1,7 @@
 import os, sys
 from concurrent.futures import ProcessPoolExecutor
+import time
+from contextlib import contextmanager
 
 
 def input(test: bool = False) -> list:
@@ -25,8 +27,6 @@ def sorted_dict(x: dict, reverse: bool = False) -> dict:
 	 return sorted(x.items(), key=lambda kv: kv[1], reverse=reverse)
 
 
-import time
-from contextlib import contextmanager
 
 @contextmanager
 def measure_us(label: str = "Block"):
