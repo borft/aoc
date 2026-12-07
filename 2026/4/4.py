@@ -31,14 +31,11 @@ def part1():
                     instr_cnt += min_l
                 else:
                     # eg. vrvr -> 2,4
-                    # print(f'testing {line} -> {min_l}:{max_l} {instr_cnt}')
                     for i in range(min_l, max_l+1):
                         # we try chunks of size min_l to max_l
                         chunk = line[0:i]
-                        # print(f'testing if {line} in {chunk * ceil(len(line)/i)} -- {i}')
                         if line in chunk * ceil(len(line)/i):
                             instruction = line
-                            # print(f'adding {i} to {instr_cnt} for {line}')
                             instr_cnt += i
                             break
 
@@ -90,8 +87,6 @@ def part1():
                                 instr_cnt += i
                                 stop = True
                                 break
-
-
 
             # if  1 or instr_cnt - prev_instr_cnt > 6:
             #     print(f'{line} c: {instr_cnt} // {instr_cnt - prev_instr_cnt} --> {instruction}')
@@ -169,8 +164,8 @@ def part2():
 
 
 def main():
-    part1()
-    part2()
+    part1() ## 8157
+    part2() ## 1675
 
 
 if __name__ == "__main__":
