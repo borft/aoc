@@ -3,7 +3,7 @@ from aoc import input, measure_us, str_replace, run_multi
 def part1():
   pass
 
-del part2():
+def part2():
   pass
   
 def main():
